@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WrapEat | Fresh. Fast. Flavorful.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fffdf8;
+      color: #333;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url('https://images.unsplash.com/photo-1606755962773-0b7c56f26f59?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+      font-weight: 700;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    }
+
+    .hero p {
+      font-size: 1.4rem;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+    }
+
+    .btn-primary {
+      background-color: #ff6600;
+      color: white;
+      padding: 14px 36px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #ff4500;
+    }
+
+    /* Section Styles */
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 1rem;
+    }
+
+    /* Menu Section */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .menu-item {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-6px);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .menu-item h3 {
+      font-size: 1.2rem;
+      margin: 15px 0 5px;
+      color: #ff6600;
+    }
+
+    .menu-item p {
+      font-size: 0.95rem;
+      padding: 0 15px 20px;
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      max-width: 480px;
+      border-radius: 20px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .about-text p {
+      margin-top: 10px;
+      font-size: 1.05rem;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: #fff7f0;
+      border-radius: 20px;
+      padding: 60px 20px;
+      margin-top: 60px;
+    }
+
+    .testimonial {
+      max-width: 700px;
+      margin: auto;
+      font-style: italic;
+      color: #444;
+    }
+
+    .testimonial span {
+      display: block;
+      margin-top: 10px;
+      font-weight: 600;
+      color: #ff6600;
+    }
+
+    /* Contact Section */
+    .contact {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .contact p {
+      font-size: 1.1rem;
+      margin: 10px 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #ddd;
+      text-align: center;
+      padding: 40px 10px;
+      margin-top: 60px;
+    }
+
+    footer a {
+      color: #ff6600;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>WrapEat</h1>
+    <p>Fresh. Fast. Flavorful.</p>
+    <a href="#menu" class="btn-primary">View Menu</a>
+  </div>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Our Favorites</h2>
+    <p>Delicious wraps made with love — from juicy chicken to vegan falafel, there’s something for everyone.</p>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80" alt="Chicken Wrap">
+        <h3>Chicken Avocado Wrap</h3>
+        <p>Grilled chicken, avocado, lettuce & herb mayo — a perfect balance of protein and freshness.</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1625948967340-bc64e63a19d8?auto=format&fit=crop&w=800&q=80" alt="Beef Wrap">
+        <h3>Spicy Beef Wrap</h3>
+        <p>Smoky chipotle beef, cheddar, jalapeños & onions — a kick you’ll love.</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1606755962773-0b7c56f26f59?auto=format&fit=crop&w=800&q=80" alt="Falafel Wrap">
+        <h3>Falafel Veggie Wrap</h3>
+        <p>Crispy falafel, hummus & tahini — 100% vegan and loaded with flavor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=900&q=80" alt="About WrapEat">
+      <div class="about-text">
+        <h2>Our Story</h2>
+        <p>At WrapEat, we believe in Fresh food — fresh ingredients, fast service, and flavors that inspire joy.  
+        Every wrap we craft is a burst of global taste wrapped in a soft tortilla.  
+        From classic chicken to plant-based falafel, we’re here to fuel your day — one bite at a time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial">
+      “Absolutely the best wraps in town!  
+      The Chicken Avocado is my go-to — always fresh and flavorful.”  
+      <span>— Rafiul, Dhaka</span>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2>Visit Us</h2>
+    <p>📍 Finland</p>
+    <p>📞 </p>
+    <p>📧 hello@wrapeat.com</p>
+    <p>Open: 11:00 AM – 11:00 PM (Everyday)</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 WrapEat | Fresh. Fast. Flavorful.</p>
+    <p>Follow us on 
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">TikTok</a>
+    </p>
+  </footer>
+
+</body>
+</html>
